@@ -249,7 +249,7 @@
 						stroke-opacity="0.5"
 						stroke-width="1"
 					>
-						<title>{feature.properties.contour} minutes of biking</title>
+						<title>{feature.properties.contour} minutes  of biking</title>
 					</path>
 				{/each}
 			{/if}
